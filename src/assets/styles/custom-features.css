@@ -1,0 +1,35 @@
+:root {
+    --custom-theme-section-vertical-space: 70px;
+    --custom-theme-site-header-height: 128px;
+    --custom-theme-site-header-height-small: 74px;
+    --custom-theme-site-extra-padding-left: 116px;
+    --custom-theme-site--medium-content-size: 896px;
+
+    --custom-theme-gradient-orange-pos: 0%;
+    --custom-theme-gradient-orange-2x: linear-gradient(90deg, #E52638 0%, #F21F22 22%, #FF4717 32%, #FF6500 50%, #E52638 100%);
+
+
+    --custom-theme-gradient-orange-border-2x: linear-gradient(white, white) padding-box, linear-gradient(90deg, #E52638 0%, #F21F22 22%, #FF4717 32%, #FF6500 50%, #FF4717 68%, #F21F22 78%, #E52638 100%) border-box;
+    --custom-theme-gradient-orange-border-2x-off-white-bg: linear-gradient(#F6F3EE, #F6F3EE) padding-box, linear-gradient(90deg, #E52638 0%, #F21F22 22%, #FF4717 32%, #FF6500 50%, #FF4717 68%, #F21F22 78%, #E52638 100%) border-box;
+    --custom-theme-gradient-orange: linear-gradient(90deg, #E52638 0%, #F21F22 24%, #FF4717 64%, #FF6500 99%);
+
+    --custom-theme-gradient-white-to-transparent: linear-gradient(180deg, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 1) 10%, rgba(255, 255, 255, 0) 100%);
+    --custom-theme-gradient-light-grey-to-transparent: linear-gradient(180deg, rgba(228, 223, 216, 1) 0%, rgba(228, 223, 216, 1) 10%, rgba(228, 223, 216, 0) 100%);
+    --custom-theme-gradient-medium-grey-to-transparent: linear-gradient(180deg, rgba(99, 94, 88, 1) 0%, rgba(99, 94, 88, 1) 10%, rgba(99, 94, 88, 0) 100%);
+
+    --custom-theme-gradient-white-to-transparent-horizontal: linear-gradient(-90deg, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 1) 10%, rgba(255, 255, 255, 0) 100%);
+
+    --custom-theme-gradient-green: linear-gradient(90deg, #0B4F7D -20.96%, #098179 17.8%, #1FA989 56.57%, #1CC492 88.11%, #1CCE96 105.19%);
+    --custom-theme-gradient-green-2x: linear-gradient(90deg, #0B4F7D -10.48%, #098179 8.9%, #1FA989 28.28%, #1CC492 40.05%, #1CCE96 52.19%, #1CC492 64.33%, #1CC492 76.1%, #098179 95.48%, #0B4F7D 114.86%);
+    --custom-theme-gradient-green-border-2x: linear-gradient(white, white), linear-gradient(90deg, #0B4F7D -10.48%, #098179 8.9%, #1FA989 28.28%, #1CC492 40.05%, #1CCE96 52.19%, #1CC492 64.33%, #1CC492 76.1%, #098179 95.48%, #0B4F7D 114.86%);
+    --custom-theme-gradient-green-border-2x-off-white-bg: linear-gradient(#F6F3EE, #F6F3EE), linear-gradient(90deg, #0B4F7D -10.48%, #098179 8.9%, #1FA989 28.28%, #1CC492 40.05%, #1CCE96 52.19%, #1CC492 64.33%, #1CC492 76.1%, #098179 95.48%, #0B4F7D 114.86%);
+    --custom-theme-gradient-red: linear-gradient(90deg, #FB012E 5.6%, #7A0066 90.44%);
+    --custom-theme-gradient-red-2x: linear-gradient(90deg, #FB012E 2.8%, #7A0066 45.22%, #7A0066 54.78%, #FB012E 97.2%);
+    --custom-theme-gradient-red-border-2x: linear-gradient(white, white), linear-gradient(90deg, #FB012E 2.8%, #7A0066 45.22%, #7A0066 54.78%, #FB012E 97.2%);
+    --custom-theme-gradient-red-border-2x-off-white-bg: linear-gradient(#F6F3EE, #F6F3EE), linear-gradient(90deg, #FB012E 2.8%, #7A0066 45.22%, #7A0066 54.78%, #FB012E 97.2%);
+    --custom-theme-gradient-purple: linear-gradient(90deg, #1D51D9 -29.87%, #2945AD -13.65%, #4442AD 14.37%, #6F3EAD 49.77%, #AA37AD 91.06%, #D233AD 117.61%);
+    --custom-theme-gradient-purple-2x: linear-gradient(90deg, #1D51D9 -14.935%, #2945AD -6.825%, #4442AD 7.185%, #6F3EAD 24.885%, #AA37AD 45.53%, #6F3EAD 75.11%, #4442AD 92.81%, #2945AD 106.825%);
+    --custom-theme-gradient-purple-border-2x: linear-gradient(white, white), linear-gradient(90deg, #1D51D9 -14.935%, #2945AD -6.825%, #4442AD 7.185%, #6F3EAD 24.885%, #AA37AD 45.53%, #D233AD 50%, #AA37AD 54.47%, #6F3EAD 75.11%, #4442AD 92.81%, #2945AD 106.825%);
+    --custom-theme-gradient-purple-border-2x-off-white-bg: linear-gradient(#F6F3EE, #F6F3EE), linear-gradient(90deg, #1D51D9 -14.935%, #2945AD -6.825%, #4442AD 7.185%, #6F3EAD 24.885%, #AA37AD 45.53%, #D233AD 50%, #AA37AD 54.47%, #6F3EAD 75.11%, #4442AD 92.81%, #2945AD 106.825%);
+
+}
