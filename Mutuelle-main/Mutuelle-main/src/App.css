@@ -1,0 +1,9 @@
+
+body, html {
+	color: #635E58;
+}
+
+* {
+	--color-text-main: #635E58;
+}
+
